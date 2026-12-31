@@ -6,7 +6,8 @@ const montserrat = Montserrat({
 });
 
 export const metadata = {
-  title: "Polynest - The Original Configurable Birdhouse"
+  title: "Polynest - The Original Configurable Birdhouse",
+  "google-site-verification": "1ZBTfubCT8MHC8GaqEQIh3FRfvn_4VfNYHGgtakRwuY"
 }
 
 export default function RootLayout({children}) {
